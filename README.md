@@ -21,11 +21,9 @@ I build NLP and LLM systems, and the tools around them. MSc in Data Science with
 
 ## Toolbox
 
-| | |
-|---|---|
-| **ML and LLMs** | PyTorch, Hugging Face Transformers, scikit-learn, retrieval, LLM evaluation, MCP |
-| **Languages** | Python, TypeScript, JavaScript, SQL, Dart |
-| **Engineering** | FastAPI, Supabase, Docker, Git, CI/CD, Linux, Cloudflare |
+- **ML and LLMs:** PyTorch, Hugging Face Transformers, scikit-learn, retrieval, LLM evaluation, MCP
+- **Languages:** Python, TypeScript, JavaScript, SQL, Dart
+- **Engineering:** FastAPI, Supabase, Docker, Git, CI/CD, Linux, Cloudflare
 
 ## Before
 
